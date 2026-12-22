@@ -12,8 +12,12 @@ Energy Sciences Network · Lawrence Berkeley National Laboratory
 
 **Computer Systems Manager** · *April 2026 – Present*
 
-* Manage a team of 5 Computer Systems Engineers responsible for critical production systems including GitLab, Ansible Automation Platform, GitHub Enterprise, Artifact storage, Google Cloud Platform integrations, and Kubernetes environments.
-* Own the team project lifecycle from ideation to implementation, product purchasing and renewals, and employee hiring and onboarding.
+* Manage a team of 5 Computer Systems Engineers responsible for critical production systems including GitLab, Ansible Automation Platform, GitHub Enterprise, artifact storage, Google Cloud Platform integrations, and Kubernetes environments.
+* Led the team in launching a LiteLLM platform that gives developers access to AI inference services.
+* Set the organization's budget for AI tools and inference services.
+* Directed Kubernetes upgrades and automation work that sped up deployments.
+* Hired and onboarded 2 engineers.
+* Own the team project lifecycle from ideation to implementation, along with product purchasing and renewals.
 
 **Computer Systems Engineer** · *January 2020 – March 2026*
 
