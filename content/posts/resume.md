@@ -15,7 +15,7 @@ Energy Sciences Network · Lawrence Berkeley National Laboratory
 * Manage a team of 5 Computer Systems Engineers responsible for critical production systems including GitLab, Ansible Automation Platform, GitHub Enterprise, artifact storage, Google Cloud Platform integrations, and Kubernetes environments.
 * Led the team in launching a LiteLLM platform that gives developers access to AI inference services.
 * Set the organization's budget for AI tools and inference services.
-* Directed Kubernetes upgrades and automation work that sped up deployments.
+* Directed the team's design and deployment of IPv6-only Kubernetes clusters, providing a modern, scalable platform for ESnet's containerized production workloads.
 * Hired and onboarded 2 engineers.
 * Own the team project lifecycle from ideation to implementation, along with product purchasing and renewals.
 
