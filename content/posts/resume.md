@@ -21,7 +21,6 @@ Energy Sciences Network · Lawrence Berkeley National Laboratory
 
 **Computer Systems Engineer** · *January 2020 – March 2026*
 
-* Led a team of 4 Computer Systems Engineers prior to formally moving into management.
 * Built and scaled Kubernetes based container platform for IPv6 native environments. Implemented GitOps based workflow for deployments using ArgoCD.
 * Implemented centralized authentication infrastructure using Keycloak, integrating over 25 applications.
 * Created and implemented CI/CD pipelines to build, test, and publish container workloads through GitLab CI and deployment with Ansible Automation Platform, enabling engineers to deploy critical workloads including ESnet's network orchestration platform.
